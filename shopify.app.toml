@@ -66,3 +66,9 @@ automatically_update_urls_on_dev = true
 url = "https://upsell-flow-git-main-tech-6124s-projects.vercel.app/apps/upsell-proxy"
 subpath = "upsell-proxy"
 prefix = "apps"
+
+[network_access]
+allowed_sources = [
+  "https://upsell-flow-lovat.vercel.app",
+  "https://upsell-flow-git-main-tech-6124s-projects.vercel.app",
+]
